@@ -1,0 +1,187 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+  --primary: #211A17;
+  --secondary: #705447;
+  --accent: #B89B83;
+  --soft-bg: #E8DCCB;
+  --background: #FAF7F2;
+  --text: #29211D;
+}
+
+body {
+    background: #FAF7F2;
+    width: 100%;
+     background: url(/IMAGES/contact.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    /* background-attachment: fixed; */
+    min-height: 100vh;
+    /* overflow: hidden; */
+}
+
+/* .........................HEADER .....................................*/
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 15%;
+    background-color: #530215;
+}
+
+header img {
+    height: 70px;
+    padding-left: 20px;
+}
+
+.navlinks {
+    display: flex;
+    gap: 40px;
+}
+
+.nav-icons {
+    display: flex;
+    gap: 40px;
+    font-family: var(--secondary);
+    font-size: 1.3em;
+    font-weight: 600;
+    color: #FAF7F2;
+
+}
+
+nav a {
+    text-decoration: none;
+    color: #FAF7F2;
+    font-family: var(--secondary);
+    font-size: 1.3em;
+    font-weight: 600;
+}
+
+.hamburger {
+    font-size: 1.3em;
+    font-weight: 900;
+    color: #FAF7F2;
+    display: none;
+}
+
+/*.................................. CONTACT..................................... */
+
+
+
+#contact {
+    width: 40vw;
+    background: rgba(250, 247, 242, 0.75);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    margin-top: 5px;
+    margin-left: 55%;
+    border: 1px solid #530215;
+    border-radius: 20px;
+    padding: 30px;
+}
+
+#contact h2 {
+    font-size: 4em;
+    color: #530215;
+    font-family: var(--text);
+}
+
+#contact p {
+    font-size: 1.3em;
+    padding-bottom: 5px;
+}
+
+/* hr {
+    color: #530215;    
+    font-weight: 900;
+} */
+
+form {
+    padding-top: 10px;
+    line-height: 3em;
+}
+
+form h3 {
+    font-size: 2em;
+    color: #530215;
+    text-shadow: 1px 1px #E8DCCB;
+    padding-bottom: 30px;
+}
+
+#form label {
+    font-size: 1.3em;
+    color: black;
+    /* line-height: 1.5em; */
+}
+
+#form input {
+    padding: 10px;
+    line-height: 1.5em;
+    width: 35vw;
+    border-radius: 20px;
+    border: 2px solid #530215;
+    font-size: 1em;
+    padding: 10px;
+    background: none;
+}
+
+select {
+    padding: 10px;
+    line-height: 1.5em;
+    width: 35vw;
+    border-radius: 20px;
+    border: 2px solid #530215;
+    font-size: 1em;
+    padding: 10px;
+    background: none;
+}
+
+#form option {
+    background-color: #E8DCCB;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+textarea {
+    padding: 10px;
+    line-height: 1.5em;
+    width: 35vw;
+    border-radius: 20px;
+    border: 2px solid #530215;
+    font-size: 1em;
+    padding: 10px;
+    background: none;
+    font-size: 1em;
+}
+
+.name {
+    display: flex;
+    gap: 9px;
+}
+
+#form .name input {
+    width: 11vw;
+}
+
+span {
+    color: #530215;
+}
+
+button {
+    padding: 10px;
+    width: 35vw;
+    font-size: 1em;
+    margin-top: 5px;
+    line-height: 1.5em;
+    border-radius: 20px;
+    border: 2px solid #E8DCCB;
+    background: #530215;
+    color: #E8DCCB;
+    font-weight: 800;
+}
+
