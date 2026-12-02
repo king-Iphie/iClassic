@@ -134,7 +134,7 @@ section img {
     justify-content: center;
     align-items: center;
     background-color: #B89B83;
-    padding: 8px 13px;
+    padding: 8px 20px;
     border-radius: 20px;
     border: 1px solid #530215;
     text-decoration: none;
@@ -148,7 +148,126 @@ section img {
 aside {
     grid-template-rows: 2/3;
     grid-column: 1/2;
-    background-color: #EFEAE3;
+    background-color: #E8DCCB;
+    margin-right: 20px;
+    border-radius: 10px;
+    position: static;
+    height: 100vh;
+    padding: 30px;
+}
+
+.filters {
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    gap: 60%;
+    padding-bottom: 40px;
+}
+
+.filters h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.5em;
+    color: #29211D;
+}
+
+.filters p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.2em;
+    color: #B89B83;
+    font-weight: 900;
+}
+
+h4 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.3em;
+    padding-bottom: 20px;
+}
+
+.price {
+    display: flex;
+    align-items: center;
+    gap: 60%;
+    padding-bottom: 10px;
+    font-size: 1.1em;
+    font-weight: 700;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.range input {
+    width: 21vw;
+    margin-bottom: 10px;
+}
+
+aside b {
+    font-size: 1.1em;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.sizes {
+    font-size: 1.4em;
+    word-spacing: 5px;
+    line-height: 1.5em;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 30px;
+}
+
+
+.green {
+    padding: 10px;
+    background-color: green;
+    border-radius: 50px;
+    width: 40px;
+    height: 40px;
+}
+
+.black {
+    padding: 10px;
+    background-color: black;
+    border-radius: 50px;
+    width: 40px;
+    height: 40px;
+}
+
+.brown {
+    padding: 10px;
+    background-color: brown;
+    border-radius: 50px;
+    width: 40px;
+    height: 40px;
+}
+
+.cream {
+    padding: 10px;
+    background-color: burlywood;
+    border-radius: 50px;
+    width: 40px;
+    height: 40px;
+}
+
+.navy {
+    padding: 10px;
+    background-color: navy;
+    border-radius: 50px;
+    width: 40px;
+    height: 40px;
+}
+
+.color {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.color p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.1em;
+    padding-top: 10px;
+}
+
+#color {
+    margin-top: 40px;
 }
 
 /*..................................... MAIN................................... */
@@ -156,16 +275,36 @@ aside {
 main {
     grid-template-rows: 2/3;
     grid-column: 2/3;
-    background-color: #705447;
+    background-color: #EFEAE3;
+    border-radius: 10px;
+}
+
+main p {
+    padding: 20px;
+    font-size: 1.5em;
+    color: #29211D;
 }
 
 .box img {
-    height: 150px;
+    height: 300px;
+    width: 300px;
 }
 
 .box {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: 1fr 1fr 1fr;
     justify-content: center;
     align-items: center;
+    margin: 10px;
+    gap: 40px;
+    width: 30vw;
+    position: relative;
+    left: 420px;
+    top: 10px;
 }
+
+.items {
+    background-color: #E8DCCB;
+    text-align: center;
+}
+
